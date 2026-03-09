@@ -2,16 +2,11 @@
 extends OmniLight3D
 class_name FlickeringFireLight
 
-## The median brightness level of the light.
-@export var base_energy = 2.0
-## The maximum amount the energy can deviate from the base (up or down).
-@export var energy_variance = 0.5
-## The median reach of the light in meters.
-@export var base_range = 5.0
-## The maximum amount the range can deviate from the base.
-@export var range_variance = 1.0
-## How fast the flicker fluctuates. Higher values create a frantic fire.
-@export var speed = 5.0
+@export var base_energy = 2.0 ## The median brightness level of the light.
+@export var energy_variance = 0.5 ## The maximum amount the energy can deviate from the base (up or down).
+@export var base_range = 5.0 ## The median reach of the light in meters.
+@export var range_variance = 1.0 ## The maximum amount the range can deviate from the base.
+@export var speed = 5.0 ## How fast the flicker fluctuates. Higher values create a frantic fire.
 
 var noise = FastNoiseLite.new()
 var time = 0.0
