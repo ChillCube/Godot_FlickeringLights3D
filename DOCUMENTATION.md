@@ -1,14 +1,7 @@
 # Godot_FlickeringLights3D API Reference
-Generated: 2026-03-09
+Generated: 2026-03-10
 
 A simple extension to omnilight3D that adds flickering. Useful for lights emitted by flames
-
-### 📦 Dependencies
-
-| Source | Reference | Repository |
-| :--- | :--- | :--- |
-
----
 
 ## Class: FlickeringFireLight
 **Inherits:** [OmniLight3D](https://docs.godotengine.org/en/stable/classes/class_omnilight3d.html)
